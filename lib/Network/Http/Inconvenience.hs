@@ -97,7 +97,7 @@ import Network.Http.RequestBuilder
 
 -- (see also http://downloads.haskell.org/~ghc/8.4.2/docs/html/users_guide/phases.html#standard-cpp-macros
 -- for a list of predefined CPP macros provided by GHC and/or Cabal; see also the cabal user's guide)
-#if defined(linux_HOST_OS) || defined(freebsd_HOST_OS)
+#if defined(linux_HOST_OS) || defined(freebsd_HOST_OS) || defined(gnu_HOST_OS)
 import System.Directory (doesDirectoryExist)
 #endif
 
